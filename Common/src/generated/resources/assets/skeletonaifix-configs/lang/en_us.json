@@ -1,0 +1,11 @@
+{
+  "skeletonaifix.configuration.option.skeletonaifix.server.toml.attack_interval_distance_scale": "Attack Interval Distance Scale",
+  "skeletonaifix.configuration.option.skeletonaifix.server.toml.attack_interval_distance_scale.button": "Edit",
+  "skeletonaifix.configuration.option.skeletonaifix.server.toml.attack_interval_distance_scale.tooltip": "§eThe fraction of the attack interval that can be scaled by distance.§r\n§6Setting this to e.g. 0.25 means 25% of the total attack interval time will scale depending on how far a target is away from the skeleton, while the remaining 75% are fixed.§r\n§eDefault Value: 0.5§r\n§6Value Range: 0.0 ~ 1.0§r",
+  "skeletonaifix.configuration.option.skeletonaifix.server.toml.attack_interval_multiplier": "Attack Interval Multiplier",
+  "skeletonaifix.configuration.option.skeletonaifix.server.toml.attack_interval_multiplier.button": "Edit",
+  "skeletonaifix.configuration.option.skeletonaifix.server.toml.attack_interval_multiplier.tooltip": "§eA multiplier for the time between ranged skeleton attacks, i.e. how long it takes the skeleton to reload.§r\n§6The default attack interval in vanilla is between 1-2 seconds depending on difficulty.§r\n§eDefault Value: 1.0§r\n§6Value Range: 0.0 ~ 4.0§r",
+  "skeletonaifix.configuration.section.skeletonaifix.server.toml": "%s Server Settings",
+  "skeletonaifix.configuration.section.skeletonaifix.server.toml.title": "%s Server Configuration",
+  "skeletonaifix.configuration.title": "%s Configuration"
+}
