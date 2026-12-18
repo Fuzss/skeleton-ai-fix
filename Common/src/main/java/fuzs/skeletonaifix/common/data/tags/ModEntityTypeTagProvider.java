@@ -2,7 +2,7 @@ package fuzs.skeletonaifix.common.data.tags;
 
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
-import fuzs.skeletonaifix.common.init.ModRegistry;
+import fuzs.skeletonaifix.common.init.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.EntityTypeTags;
@@ -16,6 +16,6 @@ public class ModEntityTypeTagProvider extends AbstractTagsProvider<EntityType<?>
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.WELL_BEHAVED_SKELETONS_ENTITY_TYPE_TAG).addTag(EntityTypeTags.SKELETONS);
+        this.tag(ModTags.EntityTypes.WELL_BEHAVED_SKELETONS_ENTITY_TYPE_TAG).addTag(EntityTypeTags.SKELETONS);
     }
 }

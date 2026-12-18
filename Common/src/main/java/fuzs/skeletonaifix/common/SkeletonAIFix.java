@@ -4,7 +4,7 @@ import fuzs.puzzleslib.common.api.config.v3.ConfigHolder;
 import fuzs.puzzleslib.common.api.core.v1.ModConstructor;
 import fuzs.puzzleslib.common.api.event.v1.entity.EntityTickEvents;
 import fuzs.skeletonaifix.common.config.ServerConfig;
-import fuzs.skeletonaifix.common.init.ModRegistry;
+import fuzs.skeletonaifix.common.init.ModTags;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.Difficulty;
 import net.minecraft.world.entity.Entity;
@@ -23,7 +23,6 @@ public class SkeletonAIFix implements ModConstructor {
 
     @Override
     public void onConstructMod() {
-        ModRegistry.bootstrap();
         registerEventHandlers();
     }
 
@@ -33,7 +32,7 @@ public class SkeletonAIFix implements ModConstructor {
 
     private static void onEndEntityTick(Entity entity) {
         if (entity instanceof AbstractSkeleton abstractSkeleton
-                && abstractSkeleton.is(ModRegistry.WELL_BEHAVED_SKELETONS_ENTITY_TYPE_TAG)) {
+                && abstractSkeleton.is(ModTags.EntityTypes.WELL_BEHAVED_SKELETONS_ENTITY_TYPE_TAG)) {
             RangedBowAttackGoal<AbstractSkeleton> bowGoal = abstractSkeleton.bowGoal;
             // disable strafing behavior
             bowGoal.strafingTime = Integer.MIN_VALUE;
